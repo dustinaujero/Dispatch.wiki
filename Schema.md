@@ -65,6 +65,7 @@
 |     name       |      data     |     details           |
 |     :---       |      :---     |     :---              |
 | id             | integer       | not null              |
+| channel_name   | integer       | not null              |
 | server_id      | integer       | not null, foreign key |
 | created_at     | string        | not null              |
 | updated_at     | string        | not null              |
