@@ -2,15 +2,31 @@
 |     name       |      data     |     details      |
 |     :---       |      :---     |     :---         |
 | id             | integer       | not null         |
-| username       | string        | not null, unique |
+| email          | string        | not null, unique |
+| username       | string        | not null, unique | 
 | password_digest| string        | not null         |
 | session_token  | string        | not null         |
-| alias          | string        | not null         | 
 | img_url        | string        | not null         |
 | created_at     | string        | not null         |
 | updated_at     | string        | not null         |
 
-* users can have an `alias` or nickname
+* User's `email` is private and only used for login
+* User's `username` is public and used to find friends
+* Users are initialized with a random default profile picture
+
+*** 
+
+### User-Alias Join Table
+|     name       |      data     |     details           |
+|     :---       |      :---     |     :---              |
+| id             | integer       | not null              |
+| user_id        | integer       | not null, foreign key |
+| channel_id     | integer       | not null, foreign key |
+| alias          | string        | not null              |
+
+* Users can have an `alias` within a channel
+* `alias` will be defaulted to user's username
+* Index on [user_id, channel_id] to avoid multiple aliases
 
 ***
 
@@ -24,6 +40,8 @@
 | created_at     | string        | not null         |
 | updated_at     | string        | not null         |
 
+* Servers are initialized with a random default profile picture
+
 ***
 
 ### Server-Moderator Join Table 
@@ -36,8 +54,8 @@
 | created_at     | string        | not null              |
 | updated_at     | string        | not null              |
 
-* servers can have multiple moderators
-* index on [moderator_id, server_id] to avoid redundant information 
+* Servers can have multiple moderators
+* Index on [moderator_id, server_id] to avoid redundant information 
 
 *** 
 
@@ -59,6 +77,6 @@
 | id             | integer       | not null              |
 | user_id        | integer       | not null, foreign key |
 | channel_id     | integer       | not null, foreign key |
-| body           | text          | not null, foreign key |
+| body           | text          | not null              |
 | created_at     | string        | not null              |
 | updated_at     | string        | not null              |
