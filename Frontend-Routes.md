@@ -18,7 +18,7 @@ Logged In
     * DirectMessagesIndex
       * DirectMessagesShow
    
-  * `/channels/:server_id/:channel_id
+  * `/channels/:server_id/:channel_id`
     * ServerIndex
     * ServerShow
       * ChannelIndex
