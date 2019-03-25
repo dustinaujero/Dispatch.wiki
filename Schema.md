@@ -36,6 +36,7 @@
 |     :---       |      :---     |     :---         |
 | id             | integer       | not null         |
 | server_name    | string        | not null         |
+| owner_id       | integer       | not null         |
 | img_url        | string        | not null         |
 | created_at     | string        | not null         |
 | updated_at     | string        | not null         |
