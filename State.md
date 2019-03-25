@@ -59,21 +59,29 @@
                  id: 1,
                  user_id: 2,
                  body: "first!!!",
+                 created_at: "2019-03-25 18:50:00",
+                 updated_at: "2019-03-25 18:50:00"
               }
               2: {
                  id: 1,
                  user_id: 1,
-                 body: "first++!!",
+                 body: "edited this one!!!",
+                 created_at: "2019-03-25 18:50:00",
+                 updated_at: "2019-03-25 19:35:16"
               }
               3: {
                  id: 1,
                  user_id: 3,
                  body: "ljljsljkadaj;adfsjkasdf;",
+                 created_at: "2019-03-25 18:50:00",
+                 updated_at: "2019-03-25 18:50:00"
               }
               4: {
                  id: 1,
                  user_id: 2,
-                 body: "사랑해"
+                 body: "사랑해",
+                 created_at: "2019-03-25 18:50:00",
+                 updated_at: "2019-03-25 18:50:00"
               }
            }
        }
