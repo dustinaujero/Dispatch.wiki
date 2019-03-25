@@ -86,7 +86,8 @@
            }
        }
        ui: {
-           loading: true/false
+           loading: true/false,
+           currentServer: 1
        }
        session: {
            id: 1
