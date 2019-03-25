@@ -41,14 +41,14 @@
            channel: {
               1: {
                  id: 1,
-                 username: "gamerz",
+                 channel_name: "gamerz",
                  img_url: "/assets/channel_default/3-.svg",
                  users: [1, 2]
                  messages: [1, 2]
               }
               2: {
                  id: 2,
-                 username: "channel_name",
+                 channel_name: "channel_name",
                  img_url: "/assets/user_default/1-.svg",
                  users: [2, 3]
                  messages: [3, 4]
