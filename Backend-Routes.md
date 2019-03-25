@@ -53,4 +53,4 @@
 * `DELETE /api/messages/:id` - API::MessagesController#destroy
   * Delete message
 
-*returns :id, :user_id, :body*
+*returns :id, :user_id, :body, :created_at, :updated_at*
